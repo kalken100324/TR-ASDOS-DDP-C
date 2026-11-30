@@ -19,7 +19,7 @@
 #include <time.h>    // time, ctime (waktu)
 #include <windows.h> // Sleep, SetConsoleCursorPosition, warna konsol
 
-// ---------- milik KALEB (kaleb_main.c) ----------
+// ---------- milik Zahra ----------
 void go(int x, int y);                 // pindahkan kursor ke kolom x, baris y
 int readInt(int *hasil);               // baca angka; return 1 jika valid, 0 jika tidak
 void readLine(char *teks, int ukuran); // baca satu baris teks (tidak boleh kosong)
@@ -28,16 +28,16 @@ void animasi(void);                    // tampilan "Loading..."
 void daftar(void);                     // layar login
 void opsi(void);                       // menu utama
 
-// ---------- milik YERLAND (yerland_rumah_suit.c) ----------
+// ---------- YERLAND ----------
 void rumah(void); // menu 1 : Rumah Pola
 void suit(void);  // menu 3 : Batu Gunting Kertas
 
-// ---------- milik GRACE (grace_bendera_author_exit.c) ----------
+// ----------  GRACE ----------
 void bendera(void); // menu 4 : Bendera Merah Putih
 void creator(void); // menu 6 : Author
 void keluar(void);  // menu 7 : Exit
 
-// ---------- milik ZAHRA (zahra_atm.c) ----------
+// ----------  Kaleb ----------
 void nasabah(void); // menu 9 : ATM gaya BCA
 
 #endif // akhir dari #ifndef CUTIE_H
