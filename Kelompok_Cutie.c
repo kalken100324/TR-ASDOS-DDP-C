@@ -558,9 +558,9 @@ void keluar(void)
     }
 
     go(48, 13);             // posisi tulisan pertama
-    printf("TERIMA KASIH"); // tulisan ucapan terima kasih
+    printf("TERIMA KASIH KAK"); // tulisan ucapan terima kasih
     go(51, 15);             // posisi tulisan kedua
-    printf("#FTIUKSW2026"); // tulisan hashtag
+    printf("#TR-DDP 2026"); // tulisan hashtag
 
     for (i = 5; i > 0; i--) // hitung mundur dari 5 sampai 1
     {
